@@ -45,17 +45,8 @@
   <br />
   <hr />
   <br />
-  
-  <!-- Contato Profissional -->
-  <div sectionclass="section" style="text-align: center;">
-    <h3 style="color: #333;">📬 Professional Contact</h3>
-    <a href="https://www.linkedin.com/in/luiz-337-data-science/" aria-label="Visit my LinkedIn profile">
-      <img src="https://skillicons.dev/icons?i=linkedin" />
-    </a>
+
   </div>
-  
-  <br />
-  <hr />
 
 </body>
 </html>         
