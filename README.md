@@ -9,7 +9,7 @@
   
   <!-- Citação Albert Einstein -->
   <h2 align="center">
-  "A mind that opens up to a new idea will never return to its original state"
+  "Uma mente que se abre a uma nova ideia nunca mais voltará ao seu estado original"
   </h2>
   
   <br />
@@ -19,8 +19,8 @@
   <!-- Descrição do Perfil -->
   <div class="section" class="section" style="text-align: center;">
     <p style="font-size: 1rem; line-height: 1.5; color: #333;">
-      This profile serves as a <strong>portfolio</strong> for projects, research, and collaboration with other users on the platform.</p>
-    <p> The program focuses primarily on data science, artificial intelligence engineering, and their underlying principles, integrating the core areas of mathematics and statistics, computer science, and business knowledge.
+      Este perfil funciona como um <strong>portfólio</strong> para projetos, pesquisas individuais e colaborações com outros usuários da plataforma/ramo tecnológico.</p>
+    <p> O perfil se concentra principalmente na ciência de dados, análise de dados, consultoria, engenharia de inteligência artificial e nos princípios subjacentes a elas, integrando as áreas fundamentais da matemática e da estatística, da ciência da computação e do conhecimento empresarial.
     </p>
   </div>
   
@@ -30,16 +30,30 @@
   
   <!-- Seção de Sistemas Operacionais -->
   <div sectionclass="section" style="text-align: center;">
-    <h3 style="color: #333;">💻 Operating Systems Used</h3>
-    <img src="https://skillicons.dev/icons?i=debian,windows" />
+    <h3 style="color: #333;">💻 Sistemas operacionais utilizados</h3>
+    <img src="https://skillicons.dev/icons?i=debian,arch,windows" />
   </div>
   
   <br />
   
   <!-- Seção de Ferramentas -->
   <div sectionclass="section" style="text-align: center;">
-    <h3 style="color: #333;">⚙️ Tools I'm looking to specialize in</h3>
-    <img src="https://skillicons.dev/icons?i=bash,python,cpp,kubernetes,docker,postgresql,gcp" />
+    <h3 style="color: #333;">⚙️ Ferramentas e Manipulação de Dados</h3>
+    <img src="https://skillicons.dev/icons?i=bash,vim,python,postgres,sqlite,notion,sublime" />
+  </div>
+
+  <br />
+
+  <div sectionclass="section" style="text-align: center;">
+    <h3 style="color: #333;">⚙️ Contêineres, Frameworks e Bibliotecas</h3>
+    <img src="https://skillicons.dev/icons?i=docker,kubernetes,tensorflow,pytorch,anaconda" />
+  </div>
+
+  <br />
+
+  <div sectionclass="section" style="text-align: center;">
+    <h3 style="color: #333;">⚙️ Ferramentas nas quais pretendo me especializar</h3>
+    <img src="https://skillicons.dev/icons?i=cpp,gcp,r" />
   </div>
   
   <br />
